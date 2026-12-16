@@ -1,0 +1,43 @@
+{
+ "osm": {
+  "nodes": 13313,
+  "ways": 1492,
+  "relations": 4,
+  "areas": 907,
+  "lines": 587,
+  "pois": 56,
+  "trees": 1
+ },
+ "gen": {
+  "blds": 2876,
+  "footprints": 0,
+  "stairs": 2552,
+  "trees": 4,
+  "celas": 0,
+  "ind": 2
+ },
+ "spawns": {
+  "poor": 39,
+  "medium": 84,
+  "rich": 1,
+  "police": 1,
+  "doctor": 1,
+  "fire": 0,
+  "jail": 0,
+  "center": 24
+ },
+ "zonas": {
+  "TownZone": 99,
+  "ParkingStall": 1474,
+  "Nav": 2186,
+  "Forest": 0,
+  "ZombiesType": 69
+ },
+ "worldmap_celulas": 92,
+ "tempos": {
+  "ler osm": 0.6,
+  "celulas": 20.6,
+  "metadados": 4.0
+ },
+ "segundos": 26.6
+}
